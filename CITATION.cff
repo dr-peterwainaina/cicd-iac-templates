@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "CI/CD and IaC Templates"
+abstract: "A reusable GitHub Actions workflow and a locked-down AWS CloudFormation S3 bucket."
+type: software
+authors:
+  - family-names: Wainaina
+    given-names: Peter
+repository-code: "https://github.com/dr-peterwainaina/cicd-iac-templates"
+license: MIT
+version: "1.0.0"
